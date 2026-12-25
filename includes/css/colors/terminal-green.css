@@ -202,6 +202,18 @@ button:hover,
     border-color: #39ff14;
 }
 
+/* Square terminal borders for payload cards */
+.payload-card .payloadContainer > .bg-gray-800 {
+    border: 1px solid #168b16;
+    border-radius: 0;
+    box-shadow: 0 0 6px rgba(57, 255, 20, 0.1);
+}
+
+.payload-card:hover .payloadContainer > .bg-gray-800 {
+    border-color: #39ff14;
+    box-shadow: 0 0 9px rgba(57, 255, 20, 0.2);
+}
+
 /* Payload categories */
 .category-tools,
 .category-advanced,
