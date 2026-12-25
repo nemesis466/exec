@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
     <title>WebKitty - Caching</title>
     <meta name="author" content="ArabPixel">
-    <link rel="stylesheet" href="./includes/css/colors/default.css">
+    <link rel="stylesheet" href="./includes/css/colors/terminal-green.css">
     <link rel="stylesheet" href="./includes/css/layouts/index.css">
     <link rel="stylesheet" href="./includes/css/cache.css">
 </head>
@@ -14,13 +14,13 @@
 <body class="bg-gray-900 text-white">
     <main class="mainContainer">
         <section class="cache-screen">
-            <div class="cache-title">Caching WebKitty</div>
+            <div class="cache-title">Загрузка кэша WebKitty</div>
             <div class="progress-bar-wrap">
                 <div class="progress-bar-fill" id="progressFill"></div>
             </div>
-            <div class="cache-subtitle" id="cacheStatus">Preparing...</div>
+            <div class="cache-subtitle" id="cacheStatus">Подготовка...</div>
         </section>
-        <div class="absolute bottom-10 text-center w-full">Firmware-Based Caching System</div>
+        <div class="absolute bottom-10 text-center w-full">СИСТЕМА КЭШИРОВАНИЯ ПО ВЕРСИИ ПРОШИВКИ</div>
         <div id="fwElement" style="bottom: 1rem;" class="absolute text-center w-full"></div>
     </main>
 
@@ -38,52 +38,52 @@
         var frame = document.getElementById('cacheFrame');
 
         // display firmware
-        document.getElementById('fwElement').textContent = 'Firmware ' + fwVersion
+        document.getElementById('fwElement').textContent = 'Прошивка ' + fwVersion
         // Listen for postMessages from the iframe (iframe_cache.js)
         window.addEventListener('message', function (event) {
             var data = event.data;
             if (!data || !data.type) return;
 
             if (data.type === 'CACHE_CHECKING') {
-                statusEl.textContent = 'Checking for updates...';
+                statusEl.textContent = 'Проверка обновлений...';
 
             } else if (data.type === 'CACHE_DOWNLOADING') {
-                statusEl.textContent = 'Caching new files...';
+                statusEl.textContent = 'Загрузка новых файлов...';
 
             } else if (data.type === 'CACHE_PROGRESS') {
                 if (data.percent >= 0) {
                     fillEl.style.width = data.percent + '%';
-                    statusEl.textContent = 'Caching the update... ' + data.percent + '%';
+                    statusEl.textContent = 'Загрузка обновления... ' + data.percent + '%';
                 } else if (data.loaded && data.total) {
-                    statusEl.textContent = 'Caching the update... (' + data.loaded + ' of ' + data.total + ')';
+                    statusEl.textContent = 'Загрузка обновления... (' + data.loaded + ' из ' + data.total + ')';
                 } else {
-                    statusEl.textContent = 'Caching the updates...';
+                    statusEl.textContent = 'Загрузка обновлений...';
                 }
 
             } else if (data.type === 'CACHE_COMPLETE') {
                 fillEl.style.width = '100%';
-                statusEl.textContent = 'Cache complete! Redirecting...';
+                statusEl.textContent = 'Кэш готов! Переход на главную страницу...';
                 setTimeout(function () {
                     window.location.replace(mainPage);
                 }, 1000);
 
             } else if (data.type === 'CACHE_UPDATED') {
                 fillEl.style.width = '100%';
-                statusEl.textContent = 'Updated to latest version! Redirecting...';
+                statusEl.textContent = 'Кэш обновлён! Переход на главную страницу...';
                 setTimeout(function () {
                     window.location.replace(mainPage);
                 }, 1000);
 
             } else if (data.type === 'CACHE_UP_TO_DATE') {
                 fillEl.style.width = '100%';
-                statusEl.textContent = 'Already up to date! Redirecting...';
+                statusEl.textContent = 'Кэш уже актуален! Переход на главную страницу...';
                 setTimeout(function () {
                     window.location.replace(mainPage);
                 }, 800);
 
             } else if (data.type === 'CACHE_ERROR') {
-                var reason = data.reason || 'Unknown error';
-                statusEl.textContent = 'Cache error: ' + reason;
+                var reason = data.reason || 'Неизвестная ошибка';
+                statusEl.textContent = 'Ошибка кэширования: ' + reason;
                 setTimeout(function () {
                     // window.location.replace(mainPage);
                 }, 3000);
@@ -91,7 +91,7 @@
         }, false);
 
         // Load the firmware-based cache page into the hidden iframe
-        statusEl.textContent = 'Starting cache for firmware ' + (fwVersion || 'unknown') + '...';
+        statusEl.textContent = 'Запуск кэширования для прошивки ' + (fwVersion || 'неизвестно') + '...';
         frame.src = targetPage;
     </script>
 </body>
