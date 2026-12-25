@@ -52,16 +52,16 @@ function loadLayout() {
 }
 
 function loadTheme() {
-    var savedColor = storage.getString('color', 'default');
+    var savedColor = storage.getString('color', 'terminal-green');
 
     // Find the radio button matching the saved theme
     var radioElement = document.querySelector('input[name="colorTheme"][value="' + savedColor + '"]');
 
     // Fallback if the saved theme doesn't exist or is invalid
     if (!radioElement) {
-        savedColor = 'default';
-        radioElement = document.querySelector('input[name="colorTheme"][value="default"]');
-        storage.set('color', 'default');
+        savedColor = 'terminal-green';
+        radioElement = document.querySelector('input[name="colorTheme"][value="terminal-green"]');
+        storage.set('color', 'terminal-green');
         setTheme(savedColor);
     }
     if (radioElement) {
