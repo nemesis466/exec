@@ -13,6 +13,7 @@ CACHE:
 ../../../includes/assets/icons/cat-face.svg
 ../../../includes/assets/icons/webkitty.svg
 ../../../includes/css/colors/catppuccino.css
+../../../includes/css/colors/terminal-green.css
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
 ../../../includes/css/layouts/compact.css
