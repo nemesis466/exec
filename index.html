@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
     <meta charset="UTF-8">
@@ -32,13 +32,14 @@
     <script>
         // Prevent "Theme Flash" by applying the href before the body renders
         var savedTheme = localStorage.getItem('theme') || "index";
-        var savedColor = localStorage.getItem('color') || "default";
+        var savedColor = localStorage.getItem('color') || "terminal-green";
         if (savedTheme) {
             document.getElementById('main-stylesheet').setAttribute('href', './includes/css/layouts/' + savedTheme + '.css');
         }
         if (savedColor) {
             document.getElementById('color-stylesheet').setAttribute('href', './includes/css/colors/' + savedColor + '.css');
         }
+        document.documentElement.lang = localStorage.getItem('language') || "ru";
         var rtlLangs = ["ar", "fa"];
         if (rtlLangs.indexOf(localStorage.getItem('language')) !== -1)
             document.dir = "rtl";
