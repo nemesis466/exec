@@ -151,9 +151,9 @@ input[type="checkbox"]:checked {
     border: 1px solid #39ff14;
 }
 
-.hover\\:bg-blue-700:hover,
-.hover\\:bg-gray-700:hover,
-.hover\\:bg-white\\/10:hover,
+.hover\:bg-blue-700:hover,
+.hover\:bg-gray-700:hover,
+.hover\:bg-white\/10:hover,
 #exploitRun:hover,
 #updateCache:hover {
     background-color: #0b260b;
@@ -169,7 +169,7 @@ button:hover,
 .border,
 .border-2,
 .border-b,
-.border-white\\/20,
+.border-white\/20,
 .border-blue-500,
 .border-gray-200,
 .border-gray-700,
