@@ -1,0 +1,220 @@
+/* Terminal Green color theme
+ * Color-only stylesheet. Layout and component positioning remain unchanged.
+ */
+
+body,
+.bg-gray-900 {
+    background-color: #000 !important;
+    color: #39ff14 !important;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.bg-gray-800,
+#choosejb-initial,
+#exploit-status-panel,
+#payloadsSection,
+#about-popup,
+#settings-popup,
+#theme-popup,
+#choose-fanThreshold,
+#default-tab-content {
+    background-color: #050805 !important;
+    color: #39ff14 !important;
+    border: 1px solid #168b16;
+    box-shadow: 0 0 8px rgba(57, 255, 20, 0.16);
+}
+
+.bg-gray-700,
+.bg-gray-700\/60 {
+    background-color: #071307 !important;
+    color: #39ff14 !important;
+}
+
+.bg-black\/50,
+#DebugConsole {
+    background-color: #000 !important;
+    color: #39ff14 !important;
+    border: 1px solid #168b16;
+}
+
+.bg-white\/5 {
+    background-color: rgba(57, 255, 20, 0.035) !important;
+}
+
+.bg-white\/10 {
+    background-color: rgba(57, 255, 20, 0.08) !important;
+}
+
+.text-white,
+.text-white\/70,
+.text-white\/80,
+.text-white\/90,
+.text-blue-500,
+.text-yellow-200,
+.text-yellow-200\/80 {
+    color: #39ff14 !important;
+}
+
+#ps-logo {
+    fill: #39ff14 !important;
+}
+
+#ps-logo-container {
+    filter: drop-shadow(0 0 8px rgba(57, 255, 20, 0.35));
+}
+
+#PS4FW,
+#exploitChainLabel,
+#click-to-start-text,
+#state,
+#payloads-section-title {
+    color: #39ff14 !important;
+    text-shadow: 0 0 6px rgba(57, 255, 20, 0.45);
+}
+
+button,
+input,
+select,
+textarea,
+label,
+.tabs button {
+    font-family: "Courier New", Courier, monospace;
+}
+
+button,
+#updateCache,
+#exploitRun,
+#autoJbTimer {
+    color: #39ff14;
+}
+
+.bg-blue-600,
+.bg-red-600,
+.bg-red-700,
+.bg-yellow-600 {
+    background-color: #073b08 !important;
+    color: #b6ffad !important;
+    border: 1px solid #39ff14;
+}
+
+.hover\\:bg-blue-700:hover,
+.hover\\:bg-gray-700:hover,
+.hover\\:bg-white\\/10:hover {
+    background-color: #0b260b !important;
+}
+
+.border,
+.border-2,
+.border-b,
+.border-white\\/20,
+.border-blue-500,
+.border-gray-200,
+.border-gray-700,
+#header2 button {
+    border-color: #168b16 !important;
+}
+
+.border-transparent {
+    border-color: transparent !important;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #39ff14;
+}
+
+input[type="radio"]:checked,
+input[type="checkbox"]:checked {
+    background-color: #39ff14;
+    border-color: #39ff14;
+}
+
+.fwSelected,
+.tabs button[aria-selected="true"] {
+    background-color: rgba(57, 255, 20, 0.1);
+    color: #39ff14 !important;
+    border-color: #39ff14 !important;
+}
+
+.tabs ul {
+    border-color: #168b16;
+}
+
+.tabs button,
+.tabs button:not([aria-selected="true"]) {
+    color: #8bdc83;
+}
+
+.tabs button:not([aria-selected="true"]):hover {
+    color: #39ff14;
+    border-color: #39ff14;
+}
+
+.payload,
+#payloadsGrid > div {
+    border-color: #168b16;
+}
+
+.category-tools,
+.category-advanced,
+.category-linux,
+.category-homebrew {
+    background-color: rgba(57, 255, 20, 0.07);
+    color: #8dff80;
+    border-color: #168b16 !important;
+}
+
+#console,
+#console *,
+pre,
+code {
+    color: #39ff14;
+    font-family: "Courier New", Courier, monospace;
+}
+
+#DebugConsole,
+#payloadsGrid,
+#theme-popup,
+#settings-popup,
+#about-popup,
+#choose-fanThreshold {
+    scrollbar-color: #168b16 #000;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #000;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #168b16;
+    border-radius: 2px;
+}
+
+#exploitRun {
+    background-color: #073b08 !important;
+    border: 1px solid #39ff14;
+    box-shadow: 0 0 9px rgba(57, 255, 20, 0.2);
+}
+
+#exploitRun:hover,
+#updateCache:hover {
+    background-color: #0b260b !important;
+    box-shadow: 0 0 12px rgba(57, 255, 20, 0.35);
+}
+
+#autoJbTimer {
+    border-color: #168b16;
+}
+
+#theme-popup-overlay,
+#settings-popup-overlay,
+#about-popup-overlay {
+    background-color: rgba(0, 0, 0, 0.82);
+}
+
+@media (max-width: 727px) {
+    body,
+    .bg-gray-900 {
+        background-color: #000 !important;
+    }
+}
