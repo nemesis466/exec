@@ -1,42 +1,89 @@
+/* Terminal Green cache screen */
+
 .cache-screen {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
+    width: calc(100% - 2rem);
+    max-width: 760px;
     min-height: 100vh;
     gap: 1.5rem;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
     text-align: center;
-    padding: 2rem;
+    background: #030803;
+    border: 1px solid #168b16;
+    box-shadow: 0 0 18px rgba(57, 255, 20, 0.12), inset 0 0 24px rgba(57, 255, 20, 0.025);
 }
 
 .cache-title {
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: #fff;
     margin-bottom: 5px;
+    color: #39ff14;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.25;
+    text-shadow: 0 0 5px rgba(57, 255, 20, 0.55), 0 0 14px rgba(57, 255, 20, 0.2);
+}
+
+.cache-title:before {
+    display: block;
+    margin-bottom: 1rem;
+    color: #168b16;
+    content: "[ WEBKITTY / CACHE SYSTEM ]";
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.16em;
 }
 
 .cache-subtitle {
+    min-height: 3em;
+    max-width: 100%;
+    color: #8dff80;
+    font-family: "Courier New", Courier, monospace;
     font-size: 1rem;
-    color: rgba(255, 255, 255, 0.55);
-    min-height: 1.5em;
+    line-height: 1.6;
+    overflow-wrap: break-word;
 }
 
 .progress-bar-wrap {
-    width: 280px;
-    height: 8px;
-    background: rgba(255, 255, 255, 0.12);
-    border-radius: 9999px;
-    overflow: hidden;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 480px;
+    height: 16px;
     margin-top: 10px;
+    overflow: hidden;
+    background: #020502;
+    border: 1px solid #168b16;
+    border-radius: 0;
+    box-shadow: inset 0 0 8px rgba(57, 255, 20, 0.08);
 }
 
 .progress-bar-fill {
-    height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, #3b82f6, #60a5fa);
-    border-radius: 9999px;
+    height: 100%;
+    background: #39ff14;
+    border-radius: 0;
+    box-shadow: 0 0 10px rgba(57, 255, 20, 0.65);
     transition: width 0.3s ease;
+}
+
+.bottom-10,
+#fwElement {
+    color: #39ff14;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-shadow: 0 0 5px rgba(57, 255, 20, 0.25);
+}
+
+#fwElement {
+    color: #8dff80;
+    font-size: 0.75rem;
 }
 
 #cacheFrame {
@@ -46,4 +93,31 @@
     height: 1px;
     opacity: 0;
     pointer-events: none;
+}
+
+@media (max-width: 600px) {
+    .cache-screen {
+        width: calc(100% - 1rem);
+        min-height: calc(100vh - 1rem);
+        margin: 0.5rem auto;
+        padding: 2rem 1rem;
+    }
+
+    .cache-title {
+        font-size: 1.55rem;
+    }
+
+    .cache-title:before {
+        font-size: 0.62rem;
+        letter-spacing: 0.1em;
+    }
+
+    .cache-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .bottom-10,
+    #fwElement {
+        font-size: 0.68rem;
+    }
 }
